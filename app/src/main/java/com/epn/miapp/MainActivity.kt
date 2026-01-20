@@ -173,7 +173,7 @@ fun ComponentesBasicos(modifier: Modifier = Modifier) {
             },
             modifier = Modifier.fillMaxWidth()
         ) {
-            Text("Obtener Ubicacion")
+            Text("Obtener la Ubicacion")
         }
     }
 
